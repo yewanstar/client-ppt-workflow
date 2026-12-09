@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "preferences",
+      "title": "制作偏好",
+      "path": "references/user-preferences.md",
+      "always": true,
+      "topics": [
+        "标题",
+        "模板",
+        "偏好"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "阶段交付",
+      "path": "references/delivery-contract.md",
+      "topics": [
+        "交付",
+        "验收"
+      ]
+    },
+    {
+      "id": "production",
+      "title": "制作方法",
+      "path": "references/production.md",
+      "topics": [
+        "PPT",
+        "Figma",
+        "还原"
+      ]
+    }
+  ]
+}

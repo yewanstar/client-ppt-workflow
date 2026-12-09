@@ -1,0 +1,4 @@
+interface:
+  display_name: "客户汇报 PPT 工作流"
+  short_description: "继承要求、检索全量经验和素材，按阶段交付Figma与可编辑PPT"
+  default_prompt: "使用 $client-ppt-workflow，结合我提供的文件和需求，先明确购买理由、主体和证据，按内容选择设计与模板，完成当前要求的汇报材料。"

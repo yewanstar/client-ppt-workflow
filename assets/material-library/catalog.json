@@ -1,0 +1,19 @@
+{
+  "assetCount": 1,
+  "nativeGroupCount": 0,
+  "records": [
+    {
+      "id": "call-governance",
+      "title": "调用治理汇报页",
+      "type": "preview",
+      "previewPath": "examples/images/调用治理.png",
+      "topics": [
+        "调用",
+        "治理",
+        "流程",
+        "交付"
+      ],
+      "note": "脱敏页面预览，非原生组件库"
+    }
+  ]
+}
